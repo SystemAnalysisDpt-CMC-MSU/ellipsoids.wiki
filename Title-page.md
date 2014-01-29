@@ -30,7 +30,9 @@ Required software:
 Please, contact [Peter Gagarinov](https://github.com/pgagarinov), [Alex Kurzhanskiy](http://lihodeev.com) or [report an issue](https://github.com/SytemAnalysisDpt-FctOfCMC-MSU/ellipsoids/issues).
 
 In case you use *ET* in your research, we would greatly appreciate if you added the corresponding reference to your publications:
-`@techreport{Kurzhanskiy:EECS-2006-46,
+
+```
+@techreport{Kurzhanskiy:EECS-2006-46,
     Author = {Kurzhanskiy, A. A. and Varaiya, P.},
     Title = {Ellipsoidal Toolbox},
     Institution = {EECS Department, University of California, Berkeley},
@@ -38,7 +40,8 @@ In case you use *ET* in your research, we would greatly appreciate if you added 
     Month = {May},
     URL = {http://code.google.com/p/ellipsoids},
     Number = {UCB/EECS-2006-46}
-}`
+}
+```
 
 
 ***
