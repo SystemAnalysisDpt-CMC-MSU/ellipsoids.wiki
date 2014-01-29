@@ -66,7 +66,7 @@ Please read (http://code.google.com/p/ellipsoids/wiki/Legacy_Toolbox_1_1_3_insta
 | [Reaching Boundary Point](http://lihodeev.com/et/boundary_point.zip) | This example illustrates how moving along the _good curve_ using known control, we reach the boundary point of the reach set at given time. |
 | [Reaching Internal Point](http://lihodeev.com/et/internal_point.zip) | By squeezing the set of controls and computing 'good curves' for the squeezed set, we can steer the system to any internal point of the reach set at given time. |
 | [Choosing Control Based on Reach Set Information](http://lihodeev.com/et/reach_info.zip) | The control can be chosen based on the reach set computed for the next time interval. Here, the black dot chooses where to go, knowing its reach set 5 seconds ahead. The reach set is displayed in red for external, and blue – for internal approximation. |
-| [Reach Set Info in 3D](http://lihodeev.com/et/reach_info3.zip) || This example is similar to the previous one, only in 3D. |
+| [Reach Set Info in 3D](http://lihodeev.com/et/reach_info3.zip) | This example is similar to the previous one, only in 3D. |
 
 ----
 
