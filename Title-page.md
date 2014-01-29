@@ -83,18 +83,18 @@ Starting with version 2.0 ET relies on
 ### ET 1.1.3
 Legacy versions of ET toolbox (1.1.3 and earlier) use YALMIP+SeDuMi toolbox combination for solving SDP problems. 
 
-*  [http://control.ee.ethz.ch/~joloef/yalmip.php YALMIP] - high-level MATLAB toolbox for rapid development of optimization code.
-*  [http://sedumi.mcmaster.ca SeDuMi] - MATLAB toolbox for solving optimization problems over symmetric cones.
-* [http://control.ee.ethz.ch/~mpt/2/ MPT2] as a toolbox that defines polytope class used in Ellipsoids toolbox.
+*  [YALMIP](http://control.ee.ethz.ch/~joloef/yalmip.php) - high-level MATLAB toolbox for rapid development of optimization code.
+*  [SeDuMi](http://sedumi.mcmaster.ca) - MATLAB toolbox for solving optimization problems over symmetric cones.
+* [MPT2](http://control.ee.ethz.ch/~mpt/2/) as a toolbox that defines polytope class used in Ellipsoids toolbox.
 
-These packages are included in the *ET* distribution. So, you don’t need to download them separately.
+These packages are included in the **ET** distribution. So, you don’t need to download them separately.
 
 ***
 
 ## Related Software
-  [http://www-iri.upc.es/people/ros/ellipsoids.html Ellipsoidal Calculus based on Propagation and Fusion]. Propagation is an operation of obtaining an ellipsoid that satisfies an affine relation with given ellipsoid. Fusion is operation of finding an ellipsoid that tightly bounds from outside the intersection of two given ellipsoids.
+  [Ellipsoidal Calculus based on Propagation and Fusion](http://www-iri.upc.es/people/ros/ellipsoids.html). Propagation is an operation of obtaining an ellipsoid that satisfies an affine relation with given ellipsoid. Fusion is operation of finding an ellipsoid that tightly bounds from outside the intersection of two given ellipsoids.
 
-  [http://sysbrain.com/gbt Geometric Bounding Toolbox (GBT)] - commercial MATLAB toolbox that deals with multidimensional convex and nonconvex polytopes and has a limited number of functions operating with ellipsoids.
+  [Geometric Bounding Toolbox (GBT)](http://sysbrain.com/gbt) - commercial MATLAB toolbox that deals with multidimensional convex and nonconvex polytopes and has a limited number of functions operating with ellipsoids.
 
-  [http://wiki.grasp.upenn.edu/~graspdoc/wiki/hst/ Hybrid System Tools] - list of free modeling and verification tools for hybrid systems.
+  [Hybrid System Tools](http://wiki.grasp.upenn.edu/~graspdoc/wiki/hst/) - list of free modeling and verification tools for hybrid systems.
 
