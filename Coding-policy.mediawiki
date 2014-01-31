@@ -1,4 +1,4 @@
-Coding policy introduces a naming convention for variables,classes,functions and some other generic requirements that every developer should follow.
+#summary Coding policy introduces a naming convention for variables,classes,functions and some other generic requirements that every developer should follow.
 
 = Introduction =
 
@@ -151,7 +151,9 @@ More specifically, you should comply with the following rules.
    # Use MLUNITEXT as a unit-testing framework for your tests. See [MLUNITEXT_unit_testing_framework_description MLUNITEXT framework description].
    # If you put class MyClass into package 'mypackage.mychildpackage' then your tests should be in `mypackage.mychildpackage.test.mlunit' while 'run_tests' function should be in `mypackage.mychildpackage.test` i.e. its full name should be `mypackage.mychildpackage.test.run_tests`.
    # Write higher-level `run_tests` function (`mypackage.test.run_test` that calls `mypackage.mychildpackage.test.run_tests`)
+
 = Program as Matlab were a statically-typified language. Fix and check input argument types =
+
    # Do not write classes/functions that can accept arguments of completely different types. The following example shows the construction that *every developer should avoid!!*
   {{{
   function result=myfunc(a)
@@ -161,6 +163,7 @@ More specifically, you should comply with the following rules.
      result=a+1;
   end 
   }}}
+
    # Check input argument types using `modgen.common.checkvar` and `modgen.common.checkmultvar` functions:
 {{{
 %check whether a condition numel(x1)==numel(x2) holds for variables  aVar and bVar
@@ -181,6 +184,7 @@ modgen.common.checkmultvar('numel(x1)==numel(x2)',...
 modgen.common.checkvar(aVar,'isnumeric(x)&&isa(x,''int32'')||isscalar(x)',...
     'errorTag','wrongInput:wrongTypes','errorMessage','Input has an incorrect type')
 }}}
+
    # Parse input argument and check their types using `modgen.common.parseparext` function (see the following example). The main purpose of `parseparext` is to parse input arguments (properties and regular inputs) but it also can check for simple conditions that do not involve multiple variables. For checking the more complex conditiosn like `numel(x1)==numel(x2)` use `checkgenext` function mentioned above. For more infromation about `modgen.common.parseparext` read its help header within the function itself. For simple inputs a more light-weight function `modgen.common.parseparams` can be used (it is different from Matlab built-in `parseparams` function).
   {{{
   [reg,isSpecVec,...
