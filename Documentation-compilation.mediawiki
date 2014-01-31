@@ -1,4 +1,4 @@
-#summary Describes a software needed and a sequence of steps a developer should follow in order to compile documentation.
+Describes a software needed and a sequence of steps a developer should follow in order to compile documentation.
 
 = Installing software =
 
