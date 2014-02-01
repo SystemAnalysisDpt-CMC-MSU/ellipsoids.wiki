@@ -1,5 +1,3 @@
-Describes a software needed and a sequence of steps a developer should follow in order to compile documentation. 
-
 **Installing software**
 
 At first, you need to install *Sphinx* according to [this
