@@ -17,6 +17,7 @@ You can find more information about rebasing here: http://git-scm.com/book/en/Gi
 ## An algorithmic issue workflow in GIT
 
 A standard issue workflow looks like this:
+
 1.  Create a new branch based on last copy of master branch. A new branch’s name should contain a commit name and issue number in github. Example: `issue_14_pgagarinov`
 2.  All the changes are made inside this branch. Every atomic change (adding a new function, changing API of a single class in all the places) should be committed separately. This allows for separating the logically unrelated changes, simplifies reading and making sure that development is done in a correct way.
 3.  If Code Review is not required – go to step 8.
