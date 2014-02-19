@@ -6,15 +6,15 @@
 -   **Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
 -   **Curve Fitting Toolbox**
 
--   **CVX 2.0 build 1010 or higher** from [http://ellipsoids.googlecode.com/files/cvx\_2\_0\_b1010\_win32.zip](http://ellipsoids.googlecode.com/files/cvx_2_0_b1010_win32.zip)
--   Install **MPT 3.0.12** from [http://control.ee.ethz.ch/\~mpt/3/](http://control.ee.ethz.ch/%7Empt/3/) following the automatic installation instructions described at [http://control.ee.ethz.ch/\~mpt/3/Main/Installation](http://control.ee.ethz.ch/%7Empt/3/Main/Installation)
+-   **CVX 2.0 build 1010 or higher** from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip)
+-   **MPT 3.0.12** with all the dependencies from [http://control.ee.ethz.ch/\~mpt/3/](http://control.ee.ethz.ch/%7Empt/3/)
 
 **How to install**
 
 -   checkout the latest source from [http://ellipsoids.googlecode.com/svn/trunk/](http://ellipsoids.googlecode.com/svn/trunk/) or download the latest package from [http://code.google.com/p/ellipsoids/downloads/list](http://code.google.com/p/ellipsoids/downloads/list)
 
 -   unzip CVX into **cvx** folder next to **products** folder(optional)
--   unzip MPT into **mpt** folder next to **products** folder(optional)
+-   following the automatic MPT3 installation instructions described at [http://control.ee.ethz.ch/\~mpt/3/Main/Installation](http://control.ee.ethz.ch/%7Empt/3/Main/Installation)
 -   navigate to **install** subfolder
 -   run s\_install script
 -   run elltool.test.run\_tests to make sure that everything works
