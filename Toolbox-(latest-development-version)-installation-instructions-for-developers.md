@@ -6,8 +6,8 @@
 -   **Matlab Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
 -   **Matlab Curve Fitting Toolbox**
 
--   **CVX 2.0 build 1010** from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip) or a newer version from [CVX official web site](http://cvxr.com/cvx/)
--   **MPT 3.0.12** with all the dependencies from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip) or a newer version from [MPT3 official web site](http://people.ee.ethz.ch/~mpt/3/)
+-   **CVX 2.0 build 1010** from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip).
+-   **MPT 3.0.12** with all the dependencies from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip).
 
 **How to install**
 
