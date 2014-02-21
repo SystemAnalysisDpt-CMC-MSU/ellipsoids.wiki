@@ -3,19 +3,19 @@
 **Matlab 2012a 32-bit or higher**. Please note that a requirement to have 32-bit version comes from a need to be able to write the reliable tests that verify the calculation results with a certain precision. This precision depends on the architecture so that a test written for 32-bit Matlab may fail in 64-bit version and vice-versa. Also the following toolboxes are required:
 
 -   **Matlab Parallel Computing Toolbox**. This toolbox will be used for running the test pack in parallel on different CPU cores which gives a significant boost on multi-core hardware.
--   **Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
--   **Curve Fitting Toolbox**
+-   **Matlab Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
+-   **Matlab Curve Fitting Toolbox**
 
--   **CVX 2.0 build 1010 or higher** from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip)
--   **MPT 3.0.12** with all the dependencies from [http://control.ee.ethz.ch/\~mpt/3/](http://control.ee.ethz.ch/%7Empt/3/)
+-   **CVX 2.0 build 1010 from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/cvx_2_0_b1010_win32.zip) or a newer version from [CVX official web site](http://cvxr.com/cvx/)
+-   **MPT 3.0.12** with all the dependencies from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0/mpt_3_0_12.zip) or a newer version from [MPT3 official web site](http://people.ee.ethz.ch/~mpt/3/)
 
 **How to install**
 
--   checkout the latest source from [http://ellipsoids.googlecode.com/svn/trunk/](http://ellipsoids.googlecode.com/svn/trunk/) or download the latest package from [http://code.google.com/p/ellipsoids/downloads/list](http://code.google.com/p/ellipsoids/downloads/list)
+-   checkout the latest development version source from master branch of [Ellipsoidal Toolbox Git Repository](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids.git) or download the latest source code snapshot from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip)
 
 -   unzip CVX into **cvx** folder next to **products** folder(optional)
--   following the automatic MPT3 installation instructions described at [http://control.ee.ethz.ch/\~mpt/3/Main/Installation](http://control.ee.ethz.ch/%7Empt/3/Main/Installation)
--   navigate to **install** subfolder
+-   follow the automatic MPT3 installation instructions described at [http://control.ee.ethz.ch/\~mpt/3/Main/Installation](http://control.ee.ethz.ch/%7Empt/3/Main/Installation)
+-   open Matlab and navigate to **install** subfolder
 -   run s\_install script
 -   run elltool.test.run\_tests to make sure that everything works
 
