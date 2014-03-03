@@ -22,9 +22,9 @@ A standard issue workflow looks like this:
 2.  All the changes are made inside this branch. Every atomic change (adding a new function, changing API of a single class in all the places) should be committed separately. This allows for separating the logically unrelated changes, simplifies reading and making sure that development is done in a correct way.
 3.  If Code Review is not required – go to step 8.
 4.  Once source code in the branch is changed, covered with tests and all the changes are committed the branch is rebased against master and is pushed into a central repository.
-5.  An issue in GitHub is marked as “Ready for Review” and assigned on your reviewer.
-6.  The reviewer takes the branch from the central repository, reads the source code and makes sure that it works properly. If the source code requires fixing – the issue in GitHub is marked as “Review failed” and assigned back on the developer. The developer repeats steps 4 and 5.
-7.  If the source code is good the reviewer marks the issue as “Ready for commit” and assigns the issue to the developer. The reviewer’s copy of the branch is deleted.
+5.  GitHub pull request for the branch is created. The pull request should be assigned to the reviewer. Status of the pull request should be "status:readyForReview"
+6.  The reviewer takes the branch from the central repository, reads the source code and makes sure that it works properly. If the source code requires fixing – the pull request in GitHub is marked as "status:reviewFailed". The developer repeats steps 4 and 5.
+7.  If the source code is good the reviewer marks the pull request as "status:readyForCommit". The reviewer’s copy of the branch is deleted.
 8.  The developer extracts the latest changes from the central repository and performs rebasing against remotes/origin/master.
 9.  The developer switches to the “master” branch and merges the changes from the developer’s branch. When this is done “no-fast-forward” flag has to be switched on.
 10.  After merging with master the developer pushes the updated master into the central repository, deletes a local copy of his/her branch and also deletes the branch remotely (pushes the deletion of the branch into the central repository).
@@ -229,4 +229,3 @@ This step is performed on a clear tree (save changes temporarily according to st
             Menu → TortoiseGit → Diff with previous version
                         Version 1: HEAD
                         Version 2: master
-            == Reassign the task to a developer. If everything is good - use "Ready for reintegration" status, otherwise - "Review failed"
