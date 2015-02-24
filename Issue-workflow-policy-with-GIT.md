@@ -33,7 +33,7 @@ A standard issue workflow looks like this:
 
 All the commands work only with clean repositories – WITHOUT any uncommitted changes.
 
-1. **Creating a new branch** 
+1. Creating a new branch 
   1.  `git checkout master`  - switch to the “master” branch (i.e. changing your current branch to “master”)**
   2.  `git pull` - download the latest changes
   3.  `git branch <my_branch_name>` - create a new branch
