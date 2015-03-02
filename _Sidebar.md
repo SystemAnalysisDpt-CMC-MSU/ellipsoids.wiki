@@ -1,0 +1,1 @@
+[Rebase: detailed manual in Russian](http://habrahabr.ru/post/161009/)
