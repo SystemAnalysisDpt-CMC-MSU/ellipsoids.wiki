@@ -230,7 +230,7 @@ More specifically, you should comply with the following rules.
 5.  If you put class MyClass[?](https://code.google.com/p/ellipsoids/w/edit/MyClass) into package 'mypackage.mychildpackage' then your tests should be in mypackage.mychildpackage.test.mlunit' while 'run\_tests' function should be in mypackage.mychildpackage.test i.e. its full name should be mypackage.mychildpackage.test.run\_tests\`.
 6.  Write higher-level run\_tests function (mypackage.test.run\_test that calls mypackage.mychildpackage.test.run\_tests)
 
-**Program as Matlab were a statically-typified language. Fix and check input argument types**
+**Program as if Matlab were a statically-typified language. Fix and check input argument types**
 
 1.  Do not write classes/functions that can accept arguments of completely different types. The following example shows the construction that **every developer should avoid!!**
 
