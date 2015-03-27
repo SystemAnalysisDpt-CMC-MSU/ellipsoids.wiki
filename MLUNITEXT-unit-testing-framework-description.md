@@ -65,7 +65,7 @@ Typical use case for MLUNITEXT
                 suiteBasic.tests,...
                 suiteAdvanced.tests));
             %
-            result=runner.run(suite);
+            resultVec=runner.run(suite);
 
 Now you can just type `mymainpackage.mychildpackage.test.run_tests` to run the tests from both use cases.
 
@@ -103,7 +103,7 @@ Let's assume that you have a few additional test cases implemented within a diff
             resList{2}=mymainpackage.mysecondpackage.test.run_tests();
             resList{1}=mymainpackage.mychildpackage.test.run_tests();
             %
-            result=[resList{:}];
+            resultVec=[resList{:}];
   The command 'mymainpackage.test.run\_tests` will run all the tests. Please note that  'mymainpackage.test.run_tests` returns results of ALL the tests in both packages.
 
 Running specific tests from a test suite
@@ -132,16 +132,16 @@ Sometimes the same test case is used multiple times with different markers. You 
 
 	testLists = cellfun(@(x)x.tests,testSuiteList,'UniformOutput',false);
 	testList=horzcat(testLists{:});
-	suite = mlunitext.test_suite(testList);	
+	suiteObj = mlunitext.test_suite(testList);	
        %
 	%run all tests from mypackage.MyTestCase for the first parameter equal to firstParam1Obj
-	suiteFiltered=suite.getCopyFiltered('first1','mypackage.MyTestCase','.*');
-	results = runner.run(suiteFiltered=suite.getCopyFiltered);
+	suiteFilteredObj=suiteObj.getCopyFiltered('first1','mypackage.MyTestCase','.*');
+	resultVec = runner.run(suiteFilteredObj);
         %
 	%run all tests from mypackage.MyTestCase for first parameter equal to firstParam1Obj and second parameter equal to secParam2Obj
-	suiteFiltered=suite.getCopyFiltered('first1_sec2','mypackage.MyTestCase','.*');
-	results = runner.run(suiteFiltered=suite.getCopyFiltered);
+	suiteFilteredObj=suiteObj.getCopyFiltered('first1_sec2','mypackage.MyTestCase','.*');
+	resultVec = runner.run(suiteFilteredObj);
         %
 	%run 'testA' test from mypackage.MyTestCase for second parameter equal to secParam2Obj
-	suiteFiltered=suite.getCopyFiltered('sec2','mypackage.MyTestCase','testA');
-	results = runner.run(suiteFiltered=suite.getCopyFiltered);
+	suiteFilteredObj=suiteObj.getCopyFiltered('sec2','mypackage.MyTestCase','testA');
+	resultVec = runner.run(suiteFilteredObj);
