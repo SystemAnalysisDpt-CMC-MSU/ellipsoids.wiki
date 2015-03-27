@@ -97,7 +97,7 @@ The same test can be written in a slightly different manner:
 Structuring the tests into packages
 ===================================
 
-1.  Let's assume that you have a few additional test cases implemented within a different package `mymainpackage.mysecondpackage.test.mlunit` along with 'mymainpackage.mysecondpackage.test.run\_tests' function. Then you can (and actually should) create a higher-level `run_tests` function in `mymainpackage.test` package that call the lower-level 'run\_test' functions (see the following code snippet)
+Let's assume that you have a few additional test cases implemented within a different package `mymainpackage.mysecondpackage.test.mlunit` along with 'mymainpackage.mysecondpackage.test.run\_tests' function. Then you can (and actually should) create a higher-level `run_tests` function in `mymainpackage.test` package that call the lower-level 'run\_test' functions (see the following code snippet)
 
             function result=run_tests(varargin)
             resList{2}=mymainpackage.mysecondpackage.test.run_tests();
@@ -106,7 +106,10 @@ Structuring the tests into packages
             result=[resList{:}];
   The command 'mymainpackage.test.run\_tests` will run all the tests. Please note that  'mymainpackage.test.run_tests` returns results of ALL the tests in both packages.
 
-2.  When you need to run tests from a specific use case (let's say `mymainpackage.mychildpackage.test.mlunit.BasicTestCase`) directly you can use `mlunitext.runtestcase` function (see the following snippet).
+Running specific tests from a test suite
+===================================
+
+When you need to run tests from a specific test case (let's say `mymainpackage.mychildpackage.test.mlunit.BasicTestCase`) directly you can use `mlunitext.runtestcase` function (see the following snippet).
 
             mlunitext.runtestcase(...
             'mymainpackage.mychildpackage.test.mlunit.BasicTestCase') % runs all tests from the test case
@@ -120,5 +123,25 @@ Structuring the tests into packages
             mlunitext.runtestcase(...
             'mymainpackage.mychildpackage.test.mlunit.BasicTestCase','testSin$') % runs only testSin test
 
+Sometimes the same test case is used multiple times with different markers. You can use `getCopyFiltered` method of `mlunitext.test_suite` class to filter the tests and run only those that match the filtering pattern:
 
- 
+	testSuiteList=cell(1,3);
+	testSuiteList=loader.load_tests_from_test_case('mypackage.MyTestCase',firstParam1Obj,secParam1Obj,'marker','first1_sec1');
+	testSuiteList=loader.load_tests_from_test_case('mypackage.MyTestCase',firstParam1Obj,secParam2Obj,'marker','first1_sec2');
+	testSuiteList=loader.load_tests_from_test_case('mypackage.MyTestCase',firstParam2Obj,secParam1Obj,'marker','first2_sec1');
+
+	testLists = cellfun(@(x)x.tests,testSuiteList,'UniformOutput',false);
+	testList=horzcat(testLists{:});
+	suite = mlunitext.test_suite(testList);	
+       %
+	%run all tests from mypackage.MyTestCase for the first parameter equal to firstParam1Obj
+	suiteFiltered=suite.getCopyFiltered('first1','mypackage.MyTestCase','.*');
+	results = runner.run(suiteFiltered=suite.getCopyFiltered);
+        %
+	%run all tests from mypackage.MyTestCase for first parameter equal to firstParam1Obj and second parameter equal to secParam2Obj
+	suiteFiltered=suite.getCopyFiltered('first1_sec2','mypackage.MyTestCase','.*');
+	results = runner.run(suiteFiltered=suite.getCopyFiltered);
+        %
+	%run 'testA' test from mypackage.MyTestCase for second parameter equal to secParam2Obj
+	suiteFiltered=suite.getCopyFiltered('sec2','mypackage.MyTestCase','testA');
+	results = runner.run(suiteFiltered=suite.getCopyFiltered);
