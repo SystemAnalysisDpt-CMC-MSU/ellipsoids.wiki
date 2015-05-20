@@ -13,3 +13,4 @@ Assuming you know both server and database names to connect to use the following
 Example:
 `equivolent.ivbehaviortesting.ivolchecker.run('prod_iv_sd_experiments','bubblefur','default')`
 
+Once a set of IV surfaces in date/ttm space for a fixed delta is created one can press "Create movie" button in the right upper corner of a figure window. This will create a movie of IV surface cuts (for a fixed delta) changing in time (in "date" space).
