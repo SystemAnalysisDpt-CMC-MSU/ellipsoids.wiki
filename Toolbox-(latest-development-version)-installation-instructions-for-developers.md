@@ -1,31 +1,20 @@
 **Prerequisites**
 
-**Matlab 2013b 32/64-bit or higher**. Please note that a requirement to have 32-bit version comes from a need to be able to write the reliable tests that verify the calculation results with a certain precision. This precision depends on the architecture so that a test written for 32-bit Matlab may fail in 64-bit version and vice-versa. Also the following toolboxes are required:
+**Matlab 2015b 32/64-bit or higher**.
+
+ Also the following toolboxes are required:
 
 -   **Matlab Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
 -   **Matlab Curve Fitting Toolbox**
 
--   **CVX 2.1 build 1074** from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0.1/cvx_2_1_b1074_win64.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0.1/cvx_2_1_b1074_win64.zip).
--   **MPT 3.0.17** with all the dependencies from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0.1/mpt_3_0_17_win64.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/v2.0.1/mpt_3_0_17_win64.zip).
+-   **CVX 2.1 build 1110** and **MPT 3.1** with all the dependencies from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/2.1/cvx2.1_b1110_mpt3_1_win32_and_win64.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/releases/download/2.1/cvx2.1_b1110_mpt3_1_win32_and_win64.zip).
 
 **How to install**
 
 -   checkout the latest development version source from master branch of [Ellipsoidal Toolbox Git Repository](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids.git) or download the latest source code snapshot from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip)
 
--   unzip CVX into `cvx` folder next to `products` folder(optional)
--   unzip MPT3 into `mpt` folder next to `products` folder or follow the automatic MPT3 installation instructions described at [http://control.ee.ethz.ch/\~mpt/3/Main/Installation](http://control.ee.ethz.ch/%7Empt/3/Main/Installation)
--   open Matlab and navigate to **install** subfolder
--   run `s_install` script
--   run `elltool.test.run_tests` to make sure that everything works
-
-Please note that a developer needs to run `s_install` script every time Matlab is started. It's because the new files/folders that the developer can create during in the process of developing the toolbox should be added to Matlab path. To automate the launch of `s_install` script it is suggested to create a separate Matlab shortcut for each source control working copy (see an example below). To do that you'll need to copy the standard Matlab shortcut and in the copied shortcut
-
-edit "Start in" field by typing in the path to "install" subfolder of your working copy
-
-edit "Target" field by adding the following string `-r "s_install,cd .." -singleCompThread` where
-
-1.  `-r "s_install,cd ..` launches `s_install` script and goes one level up in the folder hierarchy
-2.  `-singleCompThread` disables the multithreading, this is needed for the unit tests that check the precision of calculation as the latter can depend on the number of threads. Please note that this is only needed for the development. The ordinary users who just use the toolbox can skip this flag.
-
-**(recommended)** copy 'pathdef.m' file from `<MATLAB_ROOT>\toolbox\local` to install subfolder of the working copy (but **do not put `pathdef.m` under version control**). This makes Matlab use the copied `pathdef.m` for storing the path instead of using the one located in `\<MATLAB_ROOT>\toolbox\local`. This is very useful when you use Matlab for more that one project/branch as paths for these projects/branches can be different. Thus by keeping the paths for the projectsin different copies of `pathdef.m` file you ensure that files from the different project are not put to Matlab path at the same time. By construction `s_install` script cleans the path entirely first and then adds the content of the working copy to the cleaned path. However there may not be such useful script in other projects or this script can be broken so putting pathdef.m into install subfolder is just a precausion.
-![](https://raw.github.com/wiki/SystemAnalysisDpt-CMC-MSU/ellipsoids/Images/matlab_shortcut_install.png)
+-   run `start_matlab2015b_win64.bat` script from "install" subfolder. This will
+      -   start Matlab
+      -   automatically download CVX and MPT
+      -   add all necessary files to Matlab path and configure CVX and MPT, add
+-   run `elltool.test.run_tests` to make sure that everything works. All tests should pass 
