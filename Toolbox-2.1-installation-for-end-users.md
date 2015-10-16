@@ -5,7 +5,7 @@
        -   **Symbolic Math Toolbox**. This toolbox is used for a variable replacement.
 
 3. Download ET from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/2.1.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/2.1.zip) and Unzip the file into the directory where you want the toolbox to be or clone the repository and 
-switch to tag "2.1"
+switch to tag "2.1". Please note that there is no need to download neither MPT nor CVX manually, these toolboxes will be downloaded and installed automatically by the installation script. If you have previous versions of these toolboxes - please remove them.
 4. Read the copyright notice.
 5. run `start_matlab2015b_win64.bat` script from "install" subfolder. This will
       -   start Matlab
