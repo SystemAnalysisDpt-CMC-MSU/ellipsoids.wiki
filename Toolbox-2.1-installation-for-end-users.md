@@ -1,8 +1,8 @@
 1. If you have a previous version of the toolbox installed, remove it completely (including all externals like CVX and MPT).
 2. Make sure that you have the following Matlab toolboxes.
        -   **Matlab Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
-       -   **Matlab Curve Fitting Toolbox**
-       -   **Symbolic Math Toolbox**
+       -   **Matlab Curve Fitting Toolbox**. This toolbox is used for interpolation.
+       -   **Symbolic Math Toolbox**. This toolbox is used for a variable replacement.
 
 3. Download ET from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/2.1.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/2.1.zip) and Unzip the file into the directory where you want the toolbox to be or clone the repository and 
 switch to tag "2.1"
