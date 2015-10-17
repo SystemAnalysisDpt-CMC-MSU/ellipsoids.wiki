@@ -11,10 +11,12 @@
 
 **How to install**
 
--   checkout the latest development version source from master branch of [Ellipsoidal Toolbox Git Repository](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids.git) or download the latest source code snapshot from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip)
+-   Checkout the latest development version source from master branch of [Ellipsoidal Toolbox Git Repository](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids.git) or download the latest source code snapshot from [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/archive/master.zip)
 
--   run `start_matlab2015b_win64.bat` script from "install" subfolder. This will
+-   Run `start_matlab2015b_win64.bat` script from "install" subfolder. This will
       -   start Matlab
       -   automatically download CVX and MPT
       -   add all necessary files to Matlab path and configure CVX and MPT, add
--   run `elltool.test.run_tests` to make sure that everything works. All tests should pass 
+      -   add a few entries to javaclasspath.txt file located in "install" subfolder. *Jar files with java classes need to be on static class path. Static java class path can only be loaded once when Matlab starts. Thus Matlab needs to be closed and `start_matlab2015b_win64.bat` needs to be ran again. This needs to be done only once.*
+-   Close Matlab and start `start_matlab2015b_win64.bat` again. This needs to be done only once.
+-   Run `elltool.test.run_tests` to make sure that everything works. All tests should pass 
