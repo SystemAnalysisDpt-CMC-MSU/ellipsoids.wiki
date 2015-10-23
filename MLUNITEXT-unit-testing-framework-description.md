@@ -118,10 +118,21 @@ When you need to run tests from a specific test case (let's say `mymainpackage.m
             'mymainpackage.mychildpackage.test.mlunit.BasicTestCase','testSinCos') % runs only testSinCos test
             %
             mlunitext.runtestcase(...
+            'mymainpackage.mychildpackage.test.mlunit.BasicTestCase\testSinCos') % does the same
+            %
+            mlunitext.runtestcase(...
+            'mymainpackage.mychildpackage.test.mlunit.BasicTestCase.testSinCos') % does the same
+            %
+            mlunitext.runtestcase(...
             'mymainpackage.mychildpackage.test.mlunit.BasicTestCase','testSin') % runs only testSinCos and testSin tests
+            'mymainpackage.mychildpackage.test.mlunit.BasicTestCase\testSin') % does the same
             %
             mlunitext.runtestcase(...
             'mymainpackage.mychildpackage.test.mlunit.BasicTestCase','testSin$') % runs only testSin test
+            %
+            mlunitext.runtestcase(...
+            'mymainpackage.mychildpackage.test.mlunit.BasicTestCase.testSin$') % does the same
+
 
 Sometimes the same test case is used multiple times with different markers. You can use `getCopyFiltered` method of `mlunitext.test_suite` class to filter the tests and run only those that match the filtering pattern:
 
