@@ -210,10 +210,10 @@ Use the format from the following example to the letter (mind the blank spaces, 
  % isPropVal3 =false
  %
  %
- % \$Author: Peter Gagarinov  \<pgagarinov@gmail.com\> \$    \$Date: 2011-07-27 \$
- % \$Copyright: Moscow State University,
+ % $Author: Peter Gagarinov  <pgagarinov@gmail.com> $    $Date: 2011-07-27 $
+ % $Copyright: Moscow State University,
  %            Faculty of Computational Mathematics and Computer Science,
- %            System Analysis Department 2011 \$
+ %            System Analysis Department 2011 $
  %
  %
 ```
