@@ -125,7 +125,7 @@ Use the format from the following example to the letter (mind the blank spaces, 
 
 **Help header width should be under 76 symbols so that the automatic help collector can fit it properly into the toolbox manual.**
 ```
-% PARSEPAREXT behaves in the same way as modgen.common.parseparams but
+ % PARSEPAREXT behaves in the same way as modgen.common.parseparams but
  % returns property values in a more convenient form
  %
  % Input:
