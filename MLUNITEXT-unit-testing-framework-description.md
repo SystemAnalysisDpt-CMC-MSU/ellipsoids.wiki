@@ -156,3 +156,82 @@ Sometimes the same test case is used multiple times with different markers. You 
 	%run 'testA' test from mypackage.MyTestCase for second parameter equal to secParam2Obj
 	suiteFilteredObj=suiteObj.getCopyFiltered('sec2','mypackage.MyTestCase','testA');
 	resultVec = runner.run(suiteFilteredObj);
+
+
+Writing parameterized tests
+===================================
+In addition to `set_up` method `mlunitext.test_case` class defines `set_up_param` method that can be used for passing external arguments into the test case i.e. making the test *parameterized*. Here is an example of such parameterized test case.
+
+
+		classdef PrameterizedTC < mlunitext.test_case
+			properties (Access=private)
+				secretProperty
+			end
+			methods
+				function self = PrameterizedTC(varargin)
+					self = self@mlunitext.test_case(varargin{:});
+				end
+				%
+				function set_up_param(self, varargin)
+					import modgen.common.throwerror;
+					nArgs = numel(varargin);
+					if nArgs == 1
+						self.secretProperty = varargin{1};
+					elseif nArgs > 1
+						throwerror('wrongInput','Too many parameters');
+					end
+				end
+				%
+				function testSecretProperty(self)
+					SECRET_VALUE=247;
+					if ~isequal(self.secretProperty,SECRET_VALUE)
+						modgen.common.throwerror('wrongInput',...
+							['wrong value of secret propety,\n',...
+							'expected %d but received %d'],...
+							SECRET_VALUE,self.secretProperty);
+					end
+				end
+			end
+		end
+
+In `PrameterizedTC` test case class the property `secretProperty` is expected to be passed from outside via `set_up_param` method. This can be done using the following approach
+
+
+                secretVal=22;
+                suite1Obj=mlunitext.test_suite.fromTestCaseNameList(...
+                    'mlunitext.test.PrameterizedTC',...
+                    {secretVal,'marker','secretVal_22'});
+                %
+                secretVal=247;
+                suite2Obj=mlunitext.test_suite.fromTestCaseNameList(...
+                    'mlunitext.test.PrameterizedTC',...
+                    {secretVal,'marker','secretVal_247'});
+                suiteObj=mlunitext.test_suite.fromSuites(suite1Obj,...
+                    suite2Obj);
+                runnerObj=mlunitext.text_test_runner(1,1);
+                resultObj=runnerObj.run(suiteObj);
+
+Variable `resultObj` will contain a result of 2 test runs (same tests but with different markers):
+
+		>> resultObj.getNTestsRun
+
+		ans =
+
+			 2
+
+		>> resultObj.get_error_list
+
+		ans = 
+
+			'PrameterizedTC[secretVal_22]/testSecretProperty'    [1x4191 char]
+
+		>> resultObj.getNErrors
+
+		ans =
+
+			 1
+
+
+And, of course, you can always run `testSecretProperty` test using `mlunitext.runtestcase` function like this
+
+           mlunitext.runtestcase('mlunitext.test.PrameterizedTC','testSecretProperty','testParams',{1})
