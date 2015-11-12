@@ -234,4 +234,4 @@ Variable `resultObj` will contain a result of 2 test runs (same tests but with d
 
 And, of course, you can always run `testSecretProperty` test using `mlunitext.runtestcase` function like this
 
-           mlunitext.runtestcase('mlunitext.test.PrameterizedTC','testSecretProperty','testParams',{1})
+           mlunitext.runtestcase('PrameterizedTC','testSecretProperty','testParams',{1})
