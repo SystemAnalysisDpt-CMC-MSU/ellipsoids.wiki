@@ -50,7 +50,7 @@ Typical use case for MLUNITEXT
                     end
                 end
             end
-2.  When you move than one test case created, let's say `BasicTestCase` and `AdvancedTestCase` within `mymainpackage.mychildpackage.test.mlunit``' the next step would be writing `run\_tests` function within `mymainpackage.mychildpackage.test\` for these two test cases. The following code snippet shows how this can be done.
+2.  When you move than one test case created, let's say `BasicTestCase` and `AdvancedTestCase` within `mymainpackage.mychildpackage.test.mlunit` the next step would be writing `run\_tests` function within `mymainpackage.mychildpackage.test\` for these two test cases. The following code snippet shows how this can be done.
 
             function result=run_tests(varargin)
             runner = mlunitext.text_test_runner(1, 1);
