@@ -12,7 +12,7 @@ Use English as the only language of communication. Source code comments, documen
 
 **Naming and style convention**
 
-**Every developer should follow the following: [Matlab naming and style convention](http://ellipsoids.googlecode.com/svn/wiki/attachments/matlabstylereq/matlabstylereq.pdf)**
+**Every developer should follow the following: [Matlab naming and style convention](Documents/matlabstylereq.pdf)**
 
 For a quick reference, here is a short list of correct variable names
 
@@ -219,7 +219,7 @@ Use the format from the following example to the letter (mind the blank spaces, 
 ```
 **Test-driven approach**
 
-Always follow a test driven approach. To understand what the test-driven approach is please read about [Unit testing karma](http://ellipsoids.googlecode.com/svn/wiki/attachments/TheWayOfTestivus.pdf).
+Always follow a test driven approach. To understand what the test-driven approach is please read about [Unit testing karma](Documents/TheWayOfTestivus.pdf).
 
 More specifically, you should comply with the following rules.
 

@@ -1,7 +1,7 @@
 Introduction
 ============
 
-MLUNITEXT is a custom-made unit testing framework developed by Peter Gagarinov. At the moment in [r25](https://code.google.com/p/ellipsoids/source/detail?r=25) of trunk the framework is located in [https://ellipsoids.googlecode.com/svn/trunk/lib/mlunitext](https://ellipsoids.googlecode.com/svn/trunk/lib/mlunitext). It consists of the following packages.
+MLUNITEXT is a custom-made unit testing framework developed by Peter Gagarinov. At the moment in [r25](https://code.google.com/p/ellipsoids/source/detail?r=25) of trunk the framework is located in [https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/tree/master/lib/mlunitext](https://github.com/SystemAnalysisDpt-CMC-MSU/ellipsoids/tree/master/lib/mlunitext). It consists of the following packages.
 
 1.  **mlunit** - contains the classes designed for a direct use by a developers. When writing your tests you should inherit from `mlunitext.test_case` class.
 2.  **mlunit\_samples** - contain a sample test case for demo purposes. This should be the first place to look for a developer without any experience with MLUNITEXT.
