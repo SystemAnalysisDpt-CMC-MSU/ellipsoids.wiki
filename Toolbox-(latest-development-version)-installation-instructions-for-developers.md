@@ -6,7 +6,6 @@
 
 -   **Matlab Optimization Toolbox**. This toolbox is used by MPT (see below) for solving the quadratic programming problems.
 -   **Matlab Curve Fitting Toolbox**
--   **Symbolic Math Toolbox**
 -   **CVX 2.1 build 1110** and **MPT 3.1**. No need to download these toolboxes manually, just let the installation script to download them.
 
 **How to install**
