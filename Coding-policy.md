@@ -226,7 +226,7 @@ More specifically, you should comply with the following rules.
 1.  Every new feature should be complemented with a test that makes sure that the feature is implemented correctly
 2.  **Do not write non-determenistic tests** i.e. the tests that use randomly-generated data. This may result into unstable behavior when a test sporadically fails and we don't know why. However, it is a good idea to use random data for finding the tricky combinations of input arguments. I.e. you write random data-driven test, you run it in a loop to see if some realization of random vector causes a crash of a failure. Then you fix that combination and make a determenistic test out of it.
 3.  Before committing any changes make sure that you do not break existing tests.
-4.  Use MLUNITEXT as a unit-testing framework for your tests. See [MLUNITEXT framework description](https://code.google.com/p/ellipsoids/wiki/MLUNITEXT_unit_testing_framework_description).
+4.  Use https://www.mathworks.com/help/matlab/class-based-unit-tests.html (Matlab's official) or MLUNITEXT as a unit-testing framework for your tests. See [MLUNITEXT framework description](https://code.google.com/p/ellipsoids/wiki/MLUNITEXT_unit_testing_framework_description).
 5.  If you put class MyClass[?](https://code.google.com/p/ellipsoids/w/edit/MyClass) into package 'mypackage.mychildpackage' then your tests should be in mypackage.mychildpackage.test.mlunit' while 'run\_tests' function should be in mypackage.mychildpackage.test i.e. its full name should be mypackage.mychildpackage.test.run\_tests\`.
 6.  Write higher-level run\_tests function (mypackage.test.run\_test that calls mypackage.mychildpackage.test.run\_tests)
 
